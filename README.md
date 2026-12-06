@@ -27,3 +27,16 @@ This project uses Bash/Linux utilities. On Windows, run the Linux tasks in Ubunt
 
 ## Website
 After pushing this repository to GitHub, enable GitHub Pages from **Settings → Pages → Deploy from a branch → main → /(root)**.
+## Project Completion
+
+This project demonstrates practical skills in:
+
+- Linux system administration
+- Shell scripting and automation
+- Git and GitHub version control
+- REST API integration using curl
+- JSON processing using jq
+- Technical documentation
+- Personal portfolio development
+
+The project was developed as part of the Computer Science Fundamentals capstone.
