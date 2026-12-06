@@ -1,0 +1,25 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Tanishka Bisht
+Roll Number: 2601722011
+Date: Sun Dec  6 08:23:09 UTC 2026
+
+CPU INFORMATION:
+CPU Model: Intel(R) Core(TM) 3 100U
+Logical CPUs: 8
+Physical Cores: 
+
+MEMORY INFORMATION:
+               total        used        free      shared  buff/cache   available
+Mem:           5.6Gi       516Mi       5.0Gi       4.1Mi       289Mi       5.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+TOP 3 PROCESSES BY CPU USAGE:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+   1401 wsl-pro-service  0.0
+     91 systemd-udevd    0.0
+
+Report generated successfully.
+========================================
